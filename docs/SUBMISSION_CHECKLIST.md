@@ -16,10 +16,10 @@
 ## Submission hygiene
 
 - [x] The reviewed submission files contain no passwords, API keys, real student or customer records, or confidential data identified in the local review.
-- [ ] Repository or shared submission link opens and contains the relevant deliverables.
+- [x] GitHub repository cloned successfully and contains the eligible deliverables.
 - [x] Test logs are readable and sample inputs are labeled synthetic.
 - [ ] SWYNEX redistribution permission and public release scope are confirmed.
-- [ ] GitHub destination and publication approval are provided.
+- [x] GitHub destination and publication approval were provided for eligible files.
 
 ## Rubric review
 

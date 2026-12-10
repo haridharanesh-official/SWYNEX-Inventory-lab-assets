@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 records, 3 assets and register rows, correct per-asset counts, complete records and unchanged input.",Exit 0. 24 records and 3 assets verified. Per-asset counts and all event IDs matched. Working copy byte-identical. Original input SHA-256 matched.,PASS,evidence/validation-log.txt (T01)
+T02,Missing or empty input,Reject empty input with a clear message and nonzero exit. Keep valid outputs.,Exit 1. Dataset Status: Rejected Validation error: Empty input file. Valid artifacts unchanged: True. Diagnostic logged: True.,PASS,evidence/validation-log.txt (T02)
+T03,Constraint violation,Reject invalid severity with line and field. Keep valid outputs.,"Exit 1. Dataset Status: Rejected Validation error: Line 2, field severity: invalid value 'critical'. Valid artifacts unchanged: True. Diagnostic logged: True.",PASS,evidence/validation-log.txt (T03)

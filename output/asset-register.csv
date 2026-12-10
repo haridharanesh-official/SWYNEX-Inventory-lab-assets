@@ -1,0 +1,4 @@
+asset_id,owner,ownership_status,services,total_events,high_severity_events,medium_severity_events,low_severity_events,allowed_events,denied_events,review_events,event_types,source_event_ids,data_source
+LAB-01,Not provided in source,Unverified,Consultation|Installation,8,3,3,2,1,2,5,access_denied|configuration_change|login,EVENT-0003|EVENT-0014|EVENT-0016|EVENT-0017|EVENT-0019|EVENT-0021|EVENT-0023|EVENT-0024,practice-data.csv
+LAB-02,Not provided in source,Unverified,Consultation|Installation|Repair,10,4,0,6,5,1,4,access_denied|configuration_change|login,EVENT-0001|EVENT-0002|EVENT-0004|EVENT-0009|EVENT-0010|EVENT-0013|EVENT-0015|EVENT-0018|EVENT-0020|EVENT-0022,practice-data.csv
+LAB-03,Not provided in source,Unverified,Installation|Repair,6,3,1,2,1,2,3,access_denied|configuration_change|login,EVENT-0005|EVENT-0006|EVENT-0007|EVENT-0008|EVENT-0011|EVENT-0012,practice-data.csv

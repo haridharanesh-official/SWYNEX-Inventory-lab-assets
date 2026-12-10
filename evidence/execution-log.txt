@@ -1,0 +1,12 @@
+INFO practice-data.csv accepted: 24 records, 3 assets. SHA-256 matched.
+INFO practice-data.csv accepted: 24 records, 3 assets. SHA-256 matched.
+ERROR empty-input.csv rejected: Empty input file.
+ERROR invalid-input.csv rejected: Line 2, field severity: invalid value 'critical'.
+INFO practice-data.csv accepted: 24 records, 3 assets. SHA-256 matched.
+INFO practice-data.csv accepted: 24 records, 3 assets. SHA-256 matched.
+ERROR empty-input.csv rejected: Empty input file.
+ERROR invalid-input.csv rejected: Line 2, field severity: invalid value 'critical'.
+INFO practice-data.csv accepted: 24 records, 3 assets. SHA-256 matched.
+INFO practice-data.csv accepted: 24 records, 3 assets. SHA-256 matched.
+ERROR empty-input.csv rejected: Empty input file.
+ERROR invalid-input.csv rejected: Line 2, field severity: invalid value 'critical'.

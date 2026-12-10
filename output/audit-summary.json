@@ -1,0 +1,29 @@
+{
+  "total_records": 24,
+  "unique_assets": 3,
+  "unique_event_identifiers": 24,
+  "unique_services": 3,
+  "missing_input_values": 0,
+  "verified_owners": 0,
+  "unverified_owners": 3,
+  "severity_distribution": {
+    "high": 10,
+    "medium": 4,
+    "low": 10
+  },
+  "decision_distribution": {
+    "allow": 7,
+    "deny": 5,
+    "review": 12
+  },
+  "event_type_distribution": {
+    "access_denied": 8,
+    "configuration_change": 11,
+    "login": 5
+  },
+  "service_distribution": {
+    "Consultation": 8,
+    "Installation": 9,
+    "Repair": 7
+  }
+}

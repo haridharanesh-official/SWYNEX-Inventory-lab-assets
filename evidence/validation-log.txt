@@ -1,0 +1,88 @@
+python -m unittest discover -s tests -v
+Exit code: 0
+test_end_to_end_register_summary_and_integrity (test_inventory.InventoryTests.test_end_to_end_register_summary_and_integrity) ... ok
+test_order_independent_of_input (test_inventory.InventoryTests.test_order_independent_of_input) ... ok
+test_blank_fields (test_validation.ValidationTests.test_blank_fields) ... ok
+test_duplicate_column (test_validation.ValidationTests.test_duplicate_column) ... ok
+test_duplicate_identifier (test_validation.ValidationTests.test_duplicate_identifier) ... ok
+test_empty (test_validation.ValidationTests.test_empty) ... ok
+test_header_only (test_validation.ValidationTests.test_header_only) ... ok
+test_identifier_and_event_decision_preserved (test_validation.ValidationTests.test_identifier_and_event_decision_preserved) ... ok
+test_invalid_decision (test_validation.ValidationTests.test_invalid_decision) ... ok
+test_invalid_severity (test_validation.ValidationTests.test_invalid_severity) ... ok
+test_missing_column (test_validation.ValidationTests.test_missing_column) ... ok
+test_missing_file (test_validation.ValidationTests.test_missing_file) ... ok
+test_unclosed_quote (test_validation.ValidationTests.test_unclosed_quote) ... ok
+test_unexpected_column (test_validation.ValidationTests.test_unexpected_column) ... ok
+test_wrong_row_length (test_validation.ValidationTests.test_wrong_row_length) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.473s
+
+OK
+
+T01
+python -m src.main --input source/practice-data.csv --output-dir output
+Exit code: 0
+==================================================
+      SWYNEX - AUTHORIZED PRACTICE LAB AUDIT
+            TASK 01: INVENTORY LAB ASSETS
+==================================================
+
+Scope                : Simulated practice
+Dataset Status       : Accepted
+Total Records        : 24
+Unique Assets        : 3
+Verified Owners      : 0
+Unverified Owners    : 3
+
+ASSET INVENTORY
+--------------------------------------------------
+LAB-01  8 events  Consultation, Installation
+LAB-02  10 events  Consultation, Installation, Repair
+LAB-03  6 events  Installation, Repair
+
+VALIDATION STATUS
+--------------------------------------------------
+CSV checks passed. Input SHA-256 matched before and after processing.
+
+OUTPUT FILES
+--------------------------------------------------
+D:\Internship\SWYNEX Cyber Security Internship - Task 01\SWYNEX-Inventory-lab-assets\output\asset-register.csv
+D:\Internship\SWYNEX Cyber Security Internship - Task 01\SWYNEX-Inventory-lab-assets\output\audit-summary.json
+D:\Internship\SWYNEX Cyber Security Internship - Task 01\SWYNEX-Inventory-lab-assets\data\working\working-data.csv
+D:\Internship\SWYNEX Cyber Security Internship - Task 01\SWYNEX-Inventory-lab-assets\evidence\input-integrity.txt
+D:\Internship\SWYNEX Cyber Security Internship - Task 01\SWYNEX-Inventory-lab-assets\evidence\execution-log.txt
+==================================================
+
+Exit 0. 24 records and 3 assets verified. Per-asset counts and all event IDs matched. Working copy byte-identical. Original input SHA-256 matched.
+
+T02
+python -m src.main --input data/synthetic-tests/empty-input.csv --output-dir output
+Exit code: 1
+Dataset Status: Rejected
+Validation error: Empty input file.
+
+Exit 1. Dataset Status: Rejected Validation error: Empty input file. Valid artifacts unchanged: True. Diagnostic logged: True.
+
+T03
+python -m src.main --input data/synthetic-tests/invalid-input.csv --output-dir output
+Exit code: 1
+Dataset Status: Rejected
+Validation error: Line 2, field severity: invalid value 'critical'.
+
+Exit 1. Dataset Status: Rejected Validation error: Line 2, field severity: invalid value 'critical'. Valid artifacts unchanged: True. Diagnostic logged: True.
+
+All six source hashes unchanged across suite: True
+
+b743808f77badc9906be1045e3c344709aab7a58878c8952a5eabf5837d2ea38  source/data-dictionary.csv
+
+3db943e9711483b7d45627032e67822463cb1d1d83dfbebc886a113c8a04c510  source/learning-guide.pdf
+
+91b91b6d21903e30157f15b1bf9d56b18d138896828da7430a3e1be3b749f61e  source/practice-data.csv
+
+da56844d140ee0da707a2a7c38fa88bf1b1a8cc765a53437989aba63815bebe7  source/submission-checklist.pdf
+
+801dc175dab8031c501764d64d0ddfcc9b5db988a44a8c2b65782f8d5e89abb8  source/task-brief.pdf
+
+559469c6637a84f024cab3552f16cf0371316e75826635384aa369fcbcae8f7e  source/validation-template.csv

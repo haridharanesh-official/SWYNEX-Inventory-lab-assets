@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+.vscode/
+/source/*
+/data/working/working-data.csv
+*.pyo
+.idea/
+node_modules/
